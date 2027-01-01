@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Tirtha6312/coding/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Tirtha6312/coding/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Tirtha6312/coding/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Tirtha6312/coding/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -558,4 +559,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Tirtha6312/coding/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Tirtha6312/coding/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
