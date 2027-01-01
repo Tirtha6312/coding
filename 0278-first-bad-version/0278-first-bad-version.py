@@ -8,8 +8,8 @@ class Solution:
             
             if isBadVersion(mid):
                 first_bad = mid
-                right = mid - 1 
+                right = mid - 1
             else:
-                left = mid + 1  
+                left = mid + 1
         
         return first_bad
